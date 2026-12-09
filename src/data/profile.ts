@@ -1,6 +1,6 @@
 // ✏️ Ubah bagian ini dengan data dirimu sendiri.
 export const profile = {
-  name: "Fawwaz",
+  name: "King Iman",
   siteTitle: "Mancing Al-Azhfar",
   tagline: "Mutiara laut Gorontalo Utara — pulau, ikan, dan cerita dari Laut Sulawesi.",
   about:
