@@ -2,7 +2,10 @@ import Link from "next/link";
 import Waves from "@/components/Waves";
 import { activities, islands, route, stats, type Island } from "@/data/gorut";
 import { profile } from "@/data/profile";
+import { crew, king } from "@/data/mutiaraLaut";
+import PhotoGallery from "@/components/PhotoGallery";
 import { withBase } from "@/lib/basePath";
+import { getPhotos } from "@/lib/photos";
 
 const bubbles = [
   { left: "6%", size: 10, duration: 9, delay: 0 },
@@ -133,6 +136,43 @@ export default function HomePage() {
             kecamatan kepulauan di kabupaten ini. Dari sini, perahu nelayan siap mengantar ke Saronde, Mohinggito,
             Bogisa, dan pulau-pulau lainnya.
           </p>
+        </div>
+      </section>
+
+      {/* ───────── DESA MUTIARA LAUT ───────── */}
+      <section id="mutiara-laut" className="scroll-mt-16 bg-gradient-to-br from-cyan-50 via-white to-amber-50 py-24 dark:from-slate-900 dark:via-slate-950 dark:to-slate-900">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="grid gap-10 lg:grid-cols-2">
+            <div>
+              <Eyebrow>Desa Mutiara Laut · Tomilito</Eyebrow>
+              <h2 className="font-display text-4xl font-semibold leading-tight text-slate-900 dark:text-white">
+                Kerajaan kecil di pinggir Laut Sulawesi 👑
+              </h2>
+            </div>
+            <div className="space-y-4 leading-relaxed text-slate-600 dark:text-slate-400">
+              <p>
+                Di desa Mutiara Laut bertakhta <strong className="text-slate-900 dark:text-white">{king.name}</strong>, {king.title}, bersama
+                sembilan sobat setianya. Tiga dusun, tiga pulau (salah satunya Pulau Huha), dan penduduk paling sedikit
+                se-Kecamatan Tomilito. Kecil-kecil cabe rawit! 🌶️
+              </p>
+              <p className="flex flex-wrap gap-2">
+                {crew.map((name) => (
+                  <span key={name} className="rounded-full bg-white px-3 py-1 text-xs text-sky-800 ring-1 ring-sky-100 dark:bg-sky-950 dark:text-sky-200 dark:ring-sky-900">
+                    {name}
+                  </span>
+                ))}
+              </p>
+            </div>
+          </div>
+          <div className="mt-10">
+            <PhotoGallery photos={getPhotos("mutiara-laut")} limit={3} />
+          </div>
+          <Link
+            href="/mutiara-laut"
+            className="mt-8 inline-block rounded-full bg-slate-900 px-6 py-3 font-medium text-white transition hover:bg-slate-700 dark:bg-white dark:text-slate-900"
+          >
+            Kenalan sama King Iman & para Te →
+          </Link>
         </div>
       </section>
 

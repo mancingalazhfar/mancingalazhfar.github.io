@@ -8,6 +8,7 @@ Dibuat dengan **Next.js + Tailwind CSS + TypeScript**, lalu di-hosting gratis di
 | Halaman     | Isi                                                                  |
 |-------------|----------------------------------------------------------------------|
 | `/`         | Halaman utama full page: Mutiara Laut Gorontalo Utara (pulau, aktivitas, rute, konservasi) |
+| `/mutiara-laut` | Desa Mutiara Laut, Tomilito: King Iman & para Te, dusun, pulau, fakta unik, **galeri foto otomatis** |
 | `/laut`     | Fakta laut, **slider kedalaman laut interaktif**, tips menjaga laut  |
 | `/ikan`     | **Ensiklopedia ikan** dengan pencarian & filter kategori/dilindungi  |
 | `/mancing`  | Teknik mancing, **checklist perlengkapan** (tersimpan), tips, etika  |
@@ -19,6 +20,8 @@ Dibuat dengan **Next.js + Tailwind CSS + TypeScript**, lalu di-hosting gratis di
 - **Nama, judul situs, dan profil** → `src/data/profile.ts`
 - **Pulau, statistik, rute di halaman utama** → `src/data/gorut.ts`
 - **Foto pulau** → simpan di `public/foto/`, lalu isi `image: "/foto/nama.jpg"` di `src/data/gorut.ts`
+- **Foto Mutiara Laut** → taruh di `public/foto/mutiara-laut/`, push, galeri otomatis ter-update (nama file berawalan tanggal = tampil paling depan)
+- **King & para Te, dusun, fakta desa** → `src/data/mutiaraLaut.ts`
 - **Daftar ikan** → `src/data/fish.ts` (tinggal tambah objek baru)
 - **Isi tiap halaman** → `src/app/<nama-halaman>/page.tsx`
 
