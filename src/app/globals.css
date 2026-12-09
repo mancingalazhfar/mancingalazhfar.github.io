@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Ombak bergerak di bagian hero */
+@keyframes wave-move {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.wave {
+  width: 200%;
+  animation: wave-move 12s linear infinite;
+}
+.wave-slow {
+  animation-duration: 20s;
+  opacity: 0.5;
+}
+
+/* Gelembung naik */
+@keyframes bubble-up {
+  0%   { transform: translateY(0) scale(1);    opacity: 0; }
+  10%  { opacity: 0.7; }
+  100% { transform: translateY(-420px) scale(1.4); opacity: 0; }
+}
+.bubble {
+  position: absolute;
+  bottom: -20px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.35);
+  animation: bubble-up linear infinite;
+}
+
+/* Ikan berenang */
+@keyframes swim {
+  0%   { transform: translateX(-10vw) translateY(0); }
+  50%  { transform: translateX(50vw) translateY(-12px); }
+  100% { transform: translateX(110vw) translateY(0); }
+}
+.swim {
+  position: absolute;
+  animation: swim linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave, .bubble, .swim { animation: none; }
+}
