@@ -7,8 +7,7 @@ Dibuat dengan **Next.js + Tailwind CSS + TypeScript**, lalu di-hosting gratis di
 
 | Halaman     | Isi                                                                  |
 |-------------|----------------------------------------------------------------------|
-| `/`         | Halaman utama full page: Mutiara Laut Gorontalo Utara (pulau, aktivitas, rute, konservasi) |
-| `/mutiara-laut` | Desa Mutiara Laut, Tomilito: King Iman & para Te, dusun, pulau, fakta unik, **galeri foto otomatis** |
+| `/`         | Halaman utama full page: Mutiara Laut Gorontalo Utara, **Desa Mutiara Laut (King Iman & para Te, galeri foto otomatis)**, pulau, aktivitas, rute, konservasi |
 | `/laut`     | Fakta laut, **slider kedalaman laut interaktif**, tips menjaga laut  |
 | `/ikan`     | **Ensiklopedia ikan** dengan pencarian & filter kategori/dilindungi  |
 | `/mancing`  | Teknik mancing, **checklist perlengkapan** (tersimpan), tips, etika  |

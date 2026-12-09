@@ -14,7 +14,7 @@ export const profile = {
 };
 
 export const hobbies = [
-  { href: "/mutiara-laut", emoji: "🦪", title: "Mutiara Laut", desc: "Desa Mutiara Laut, Tomilito: kerajaan King Iman dan para Te." },
+  { href: "/#mutiara-laut", emoji: "🦪", title: "Mutiara Laut", desc: "Desa Mutiara Laut, Tomilito: kerajaan King Iman dan para Te." },
   { href: "/laut", emoji: "🌊", title: "Laut", desc: "Fakta laut, zona kedalaman, dan kekayaan laut Indonesia." },
   { href: "/ikan", emoji: "🐠", title: "Ikan", desc: "Ensiklopedia mini ikan laut, dari kerapu sampai hiu paus." },
   { href: "/mancing", emoji: "🎣", title: "Mancing", desc: "Teknik, checklist perlengkapan, dan etika memancing." },

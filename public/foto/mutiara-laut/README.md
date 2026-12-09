@@ -1,7 +1,7 @@
 # 📷 Foto Mutiara Laut
 
 Taruh foto di folder ini (`.jpg`, `.jpeg`, `.png`, `.webp`), lalu push ke GitHub.
-Galeri di halaman **/mutiara-laut** dan di halaman utama akan otomatis ter-update.
+Galeri di bagian **Mutiara Laut** pada halaman utama akan otomatis ter-update.
 
 Tips nama file supaya foto terbaru tampil paling depan dan keterangannya rapi:
 
