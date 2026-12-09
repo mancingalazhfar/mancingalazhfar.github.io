@@ -1,4 +1,4 @@
-# 🌊 Anak Laut — Situs Pribadi Pecinta Laut
+# 🌊 Mancing Al-Azhfar — Mutiara Laut Gorontalo Utara
 
 Situs statis tentang laut, ikan, mancing, memanah, dan berenang.
 Dibuat dengan **Next.js + Tailwind CSS + TypeScript**, lalu di-hosting gratis di **GitHub Pages**.
@@ -7,7 +7,7 @@ Dibuat dengan **Next.js + Tailwind CSS + TypeScript**, lalu di-hosting gratis di
 
 | Halaman     | Isi                                                                  |
 |-------------|----------------------------------------------------------------------|
-| `/`         | Hero dengan ombak & ikan bergerak, profil, kartu hobi                |
+| `/`         | Halaman utama full page: Mutiara Laut Gorontalo Utara (pulau, aktivitas, rute, konservasi) |
 | `/laut`     | Fakta laut, **slider kedalaman laut interaktif**, tips menjaga laut  |
 | `/ikan`     | **Ensiklopedia ikan** dengan pencarian & filter kategori/dilindungi  |
 | `/mancing`  | Teknik mancing, **checklist perlengkapan** (tersimpan), tips, etika  |
@@ -17,6 +17,8 @@ Dibuat dengan **Next.js + Tailwind CSS + TypeScript**, lalu di-hosting gratis di
 ## ✏️ Mengubah isi
 
 - **Nama, judul situs, dan profil** → `src/data/profile.ts`
+- **Pulau, statistik, rute di halaman utama** → `src/data/gorut.ts`
+- **Foto pulau** → simpan di `public/foto/`, lalu isi `image: "/foto/nama.jpg"` di `src/data/gorut.ts`
 - **Daftar ikan** → `src/data/fish.ts` (tinggal tambah objek baru)
 - **Isi tiap halaman** → `src/app/<nama-halaman>/page.tsx`
 
@@ -53,6 +55,29 @@ Setiap kali kamu `git push`, situs akan otomatis diperbarui.
 
 > 💡 Jika nama repo-nya `USERNAME.github.io`, situs akan tampil langsung di
 > `https://USERNAME.github.io/` tanpa nama repo di belakangnya.
+
+## ⚠️ Yang tampil malah isi README?
+
+Artinya GitHub Pages masih memakai mode **Deploy from a branch**.
+Buka **Settings → Pages → Source**, ganti menjadi **GitHub Actions**, lalu buka tab **Actions**
+dan jalankan ulang workflow **Deploy ke GitHub Pages** (Run workflow).
+
+## 🌐 Mengganti alamat situs
+
+**Gratis: `mancing-alazhfar.github.io`**
+1. Buat organisasi gratis bernama `mancing-alazhfar` di github.com/organizations/new.
+2. Pindahkan repo ke organisasi itu (Settings → Danger Zone → Transfer).
+3. Ganti nama repo menjadi `mancing-alazhfar.github.io` (Settings → General → Repository name).
+4. Settings → Pages → Source → GitHub Actions, lalu Run workflow.
+
+**Berbayar: domain sendiri, mis. `mancing-alazhfar.io`**
+1. Beli domainnya di registrar (Niagahoster, Namecheap, Cloudflare, dll.).
+2. Buat file `public/CNAME` berisi satu baris: `mancing-alazhfar.io`
+3. Di pengaturan DNS registrar, tambahkan 4 record **A** untuk `@`:
+   `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+   serta record **CNAME** `www` → `USERNAME.github.io`
+4. Repo → Settings → Pages → **Custom domain**: isi `mancing-alazhfar.io` → Save.
+5. Setelah DNS aktif (bisa beberapa jam), centang **Enforce HTTPS**.
 
 ## Teknologi (sesuai roadmap)
 

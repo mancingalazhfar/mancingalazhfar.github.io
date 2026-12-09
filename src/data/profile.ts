@@ -1,14 +1,16 @@
 // ✏️ Ubah bagian ini dengan data dirimu sendiri.
 export const profile = {
-  name: "Nama Kamu",
-  siteTitle: "Anak Laut",
-  tagline: "Laut, ikan, mancing, memanah & berenang — catatan dari seorang pecinta laut.",
+  name: "Fawwaz",
+  siteTitle: "Mancing Al-Azhfar",
+  tagline: "Mutiara laut Gorontalo Utara — pulau, ikan, dan cerita dari Laut Sulawesi.",
   about:
-    "Halo! Saya senang menghabiskan waktu di dekat laut. Mancing di pagi hari, berenang saat ombak tenang, dan berlatih memanah di akhir pekan. Situs ini tempat saya menyimpan catatan, tips, dan hal-hal menarik tentang dunia bawah laut.",
-  location: "Indonesia",
+    "Saya senang menghabiskan waktu di laut: mancing di pagi hari, berenang saat ombak tenang, dan berlatih memanah di akhir pekan. Situs ini tempat saya berbagi keindahan laut Gorontalo Utara beserta tips dan catatan dari setiap perjalanan.",
+  location: "Gorontalo Utara",
   // Kosongkan ("") jika tidak ingin ditampilkan.
+  // WhatsApp: format internasional tanpa + atau 0 di depan, mis. "6281234567890"
+  whatsapp: "",
   instagram: "",
-  github: "",
+  github: "fawwaz404",
 };
 
 export const hobbies = [

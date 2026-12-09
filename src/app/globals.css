@@ -1,14 +1,19 @@
 @import "tailwindcss";
 
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: var(--font-playfair), Georgia, "Times New Roman", serif;
+}
+
 :root {
   color-scheme: light dark;
 }
 
-body {
-  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+html {
+  scroll-behavior: smooth;
 }
 
-/* Ombak bergerak di bagian hero */
+/* Ombak bergerak */
 @keyframes wave-move {
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
@@ -26,13 +31,13 @@ body {
 @keyframes bubble-up {
   0%   { transform: translateY(0) scale(1);    opacity: 0; }
   10%  { opacity: 0.7; }
-  100% { transform: translateY(-420px) scale(1.4); opacity: 0; }
+  100% { transform: translateY(-80vh) scale(1.4); opacity: 0; }
 }
 .bubble {
   position: absolute;
   bottom: -20px;
   border-radius: 9999px;
-  background: rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.3);
   animation: bubble-up linear infinite;
 }
 
@@ -47,6 +52,28 @@ body {
   animation: swim linear infinite;
 }
 
+/* Mutiara berkilau */
+@keyframes pearl-glow {
+  0%, 100% { box-shadow: 0 0 40px 8px rgba(255, 255, 255, 0.25), inset -12px -16px 30px rgba(148, 163, 184, 0.5); }
+  50%      { box-shadow: 0 0 70px 18px rgba(186, 230, 253, 0.45), inset -12px -16px 30px rgba(148, 163, 184, 0.5); }
+}
+.pearl {
+  border-radius: 9999px;
+  background: radial-gradient(circle at 32% 28%, #ffffff 0%, #f1f5f9 22%, #e0f2fe 45%, #cbd5e1 75%, #94a3b8 100%);
+  animation: pearl-glow 5s ease-in-out infinite;
+}
+
+/* Sinar matahari dari permukaan */
+.light-rays {
+  background: repeating-linear-gradient(
+    100deg,
+    rgba(255, 255, 255, 0.07) 0 40px,
+    transparent 40px 120px
+  );
+  mask-image: linear-gradient(to bottom, black, transparent 70%);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .wave, .bubble, .swim { animation: none; }
+  .wave, .bubble, .swim, .pearl { animation: none; }
+  html { scroll-behavior: auto; }
 }
