@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { hobbies, profile } from "@/data/profile";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Navbar() {
   const pathname = usePathname().replace(/\/$/, "") || "/";
@@ -32,6 +33,7 @@ export default function Navbar() {
             );
           })}
         </ul>
+        <ThemeToggle />
       </nav>
     </header>
   );
